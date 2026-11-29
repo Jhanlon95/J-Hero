@@ -1,5 +1,15 @@
 AddonId: J-Hero_c0fabc1d-aadb-41e8-be6c-82e27147f6e4
 Packages:
+  - Version: 1.4
+    RequiredApiVersion: 2.10.0
+    ReleaseDate: 2026-11-29
+    PackageUrl: https://github.com/Jhanlon95/J-Hero/releases/download/v1.4/J-Hero_c0fabc1d-aadb-41e8-be6c-82e27147f6e4_1_4.pthm
+    Changelog:
+          - Refactoring for performance
+          - Fixing width issues
+          - Adding logos for filters named "Epic Games Store" and "Retro"
+          - Adding Achievement count to the game details
+          - Refactoring to use Playnite Achievements directly instead of SuccessStory's
   - Version: 1.3
     RequiredApiVersion: 2.4.0
     ReleaseDate: 2023-02-01
