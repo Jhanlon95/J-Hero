@@ -33,3 +33,5 @@ _ReSharper*/
 packages/
 /bin/Debug/
 /obj/Debug
+/bin/
+/obj/
