@@ -2,7 +2,7 @@ AddonId: J-Hero_c0fabc1d-aadb-41e8-be6c-82e27147f6e4
 Name: J-Hero
 Author: jhanlon95
 ShortDescription: Fork of McHero where I made changes to the way I'd like it, designed for Handhelds
-InstallerManifestUrl: https://github.com/Jhanlon95/J-Hero/blob/main/Manifests/Installer_Manifest.yaml
+InstallerManifestUrl: https://raw.githubusercontent.com/Jhanlon95/J-Hero/refs/heads/main/Manifests/Installer_Manifest.yaml
 SourceUrl: https://github.com/Jhanlon95/J-Hero
 Packages:
   - Version: 1.4
