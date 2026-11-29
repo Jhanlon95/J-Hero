@@ -28,7 +28,8 @@ obj/
 _ReSharper*/
 [Tt]est[Rr]esult*
 .vs/
+.idea/
 #Nuget packages folder
 packages/
-vs*
-obj*
+/bin/Debug/
+/obj/Debug
