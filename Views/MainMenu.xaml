@@ -11,7 +11,7 @@
 
     <Style x:Key="MainMenuButton" BasedOn="{StaticResource {x:Type ButtonEx}}" TargetType="ButtonEx">
         <Setter Property="Margin" Value="10,0,25,0" />
-	    <Setter Property="Height" Value="70" />	
+	    <Setter Property="Height" Value="55" />	
         <Setter Property="HorizontalContentAlignment" Value="Right" />
 		<Setter Property="Template">
             <Setter.Value>
@@ -44,7 +44,7 @@
             </Setter.Value>
         </Setter>
     </Style>
-
+    
     <DataTemplate x:Key="MainMenuHeaderTemplate">
         <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="20,30">
             <TextBlock Text="" FontSize="24" Style="{DynamicResource TextBlockBaseStyle}"
@@ -101,7 +101,31 @@
                        VerticalAlignment="Center" HorizontalAlignment="Center" Margin="20,0,20,0"/>
         </StackPanel>
     </DataTemplate>
+    
+    <DataTemplate x:Key="MainMenuClientsButtonTemplate">
+        <StackPanel Orientation="Horizontal">
+            <TextBlock Text="{DynamicResource LOCMenuOpenClient}" VerticalAlignment="Center" />
+            <TextBlock Text="&#xec84;" FontFamily="{DynamicResource FontIcoFont}" FontSize="24"
+                       VerticalAlignment="Center" HorizontalAlignment="Center" Margin="20,0,20,0"/>
+        </StackPanel>
+    </DataTemplate>
 
+    <DataTemplate x:Key="MainMenuToolsButtonTemplate">
+        <StackPanel Orientation="Horizontal">
+            <TextBlock Text="{DynamicResource LOCMenuTools}" VerticalAlignment="Center" />
+            <TextBlock Text="&#xf013;" FontFamily="{DynamicResource FontIcoFont}" FontSize="24"
+                       VerticalAlignment="Center" HorizontalAlignment="Center" Margin="20,0,20,0"/>
+        </StackPanel>
+    </DataTemplate>
+
+    <DataTemplate x:Key="MainMenuExtensionsButtonTemplate">
+        <StackPanel Orientation="Horizontal">
+            <TextBlock Text="{DynamicResource LOCExtensions}" VerticalAlignment="Center" />
+            <TextBlock Text="&#xefc7;" FontFamily="{DynamicResource FontIcoFont}" FontSize="24"
+                       VerticalAlignment="Center" HorizontalAlignment="Center" Margin="20,0,20,0"/>
+        </StackPanel>
+    </DataTemplate>    
+    
     <DataTemplate x:Key="MainMenuShutdowButtonTemplate">
         <StackPanel Orientation="Horizontal">
             <TextBlock Text="{DynamicResource LOCMenuShutdownSystem}" VerticalAlignment="Center" />

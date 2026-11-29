@@ -36,6 +36,7 @@
 							<StackPanel Grid.Row="1" Grid.Column="1">
 								<StackPanel.Style>
 									<Style TargetType="StackPanel">
+										<Setter Property="RenderTransform"><Setter.Value><TranslateTransform/></Setter.Value></Setter>
 										<Setter Property="Visibility" Value="Collapsed" />
 										<Setter Property="Opacity" Value="0" />
 										<Style.Triggers>
@@ -46,11 +47,11 @@
 												<DataTrigger.EnterActions>
 													<BeginStoryboard>
 														<Storyboard>
-															<ThicknessAnimation Storyboard.TargetProperty="Margin" Duration="0:0:1" From="0,150,0,0" To="0">
-																<ThicknessAnimation.EasingFunction>
+															<DoubleAnimation Storyboard.TargetProperty="(UIElement.RenderTransform).(TranslateTransform.Y)" Duration="0:0:1" From="75" To="0">
+																<DoubleAnimation.EasingFunction>
 																	<CubicEase EasingMode="EaseOut"/>
-																</ThicknessAnimation.EasingFunction>
-															</ThicknessAnimation>
+																</DoubleAnimation.EasingFunction>
+															</DoubleAnimation>
 															<DoubleAnimation Storyboard.TargetProperty="Opacity" Duration="0:0:0.7" From="0" To="1"/>
 														</Storyboard>
 													</BeginStoryboard>
@@ -58,11 +59,11 @@
 												<DataTrigger.ExitActions>
 													<BeginStoryboard>
 														<Storyboard>
-															<ThicknessAnimation Storyboard.TargetProperty="Margin" Duration="0:0:0.7" From="0" To="0,50,0,0">
-																<ThicknessAnimation.EasingFunction>
+															<DoubleAnimation Storyboard.TargetProperty="(UIElement.RenderTransform).(TranslateTransform.Y)" Duration="0:0:0.7" From="0" To="25">
+																<DoubleAnimation.EasingFunction>
 																	<CubicEase EasingMode="EaseOut"/>
-																</ThicknessAnimation.EasingFunction>
-															</ThicknessAnimation>
+																</DoubleAnimation.EasingFunction>
+															</DoubleAnimation>
 														</Storyboard>
 													</BeginStoryboard>
 												</DataTrigger.ExitActions>
@@ -110,7 +111,8 @@
 						<StackPanel Grid.Row="1" Grid.Column="1">
 							<StackPanel.Style>
 								<Style TargetType="StackPanel">
-									<Setter Property="Visibility" Value="Visible" />
+									<Setter Property="RenderTransform"><Setter.Value><TranslateTransform/></Setter.Value></Setter>
+										<Setter Property="Visibility" Value="Visible" />
 									<Style.Triggers>
 										<DataTrigger Binding="{PluginSettings Plugin=ExtraMetadataLoader, Path=IsAnyLogoAvailable, FallbackValue=True}" Value="True">
 											<Setter Property="Visibility" Value="Collapsed" />
@@ -119,11 +121,11 @@
 											<DataTrigger.EnterActions>
 												<BeginStoryboard>
 													<Storyboard>
-														<ThicknessAnimation Storyboard.TargetProperty="Margin" Duration="0:0:1" From="0,150,0,0" To="0">
-															<ThicknessAnimation.EasingFunction>
+														<DoubleAnimation Storyboard.TargetProperty="(UIElement.RenderTransform).(TranslateTransform.Y)" Duration="0:0:1" From="75" To="0">
+															<DoubleAnimation.EasingFunction>
 																<CubicEase EasingMode="EaseOut"/>
-															</ThicknessAnimation.EasingFunction>
-														</ThicknessAnimation>
+															</DoubleAnimation.EasingFunction>
+														</DoubleAnimation>
 														<DoubleAnimation Storyboard.TargetProperty="Opacity" Duration="0:0:0.7" From="0" To="1"/>
 													</Storyboard>
 												</BeginStoryboard>
@@ -131,11 +133,11 @@
 											<DataTrigger.ExitActions>
 												<BeginStoryboard>
 													<Storyboard>
-														<ThicknessAnimation Storyboard.TargetProperty="Margin" Duration="0:0:0.7" From="0" To="0,150,0,0">
-															<ThicknessAnimation.EasingFunction>
+														<DoubleAnimation Storyboard.TargetProperty="(UIElement.RenderTransform).(TranslateTransform.Y)" Duration="0:0:0.7" From="0" To="75">
+															<DoubleAnimation.EasingFunction>
 																<CubicEase EasingMode="EaseOut"/>
-															</ThicknessAnimation.EasingFunction>
-														</ThicknessAnimation>
+															</DoubleAnimation.EasingFunction>
+														</DoubleAnimation>
 													</Storyboard>
 												</BeginStoryboard>
 											</DataTrigger.ExitActions>
@@ -143,17 +145,15 @@
 									</Style.Triggers>
 								</Style>
 							</StackPanel.Style>
-							<Border BorderBrush="{DynamicResource GridItemBorderBrush}" Width="Auto" Opacity="{DynamicResource GridContainerOpacity}" Background="#00252525">
-								<Border.Effect>
-									<DropShadowEffect Opacity="0.75" BlurRadius="15" ShadowDepth="0"/>
-								</Border.Effect>
-								<Border.CacheMode>
-									<BitmapCache RenderAtScale="2" />
-								</Border.CacheMode>
-							<Image x:Name="PART_ImageCover"
-								   RenderOptions.BitmapScalingMode="Fant"
+							<Grid>
+								<Border Margin="-8" CornerRadius="6" Background="#26000000" IsHitTestVisible="False" Opacity="{DynamicResource GridContainerOpacity}"/>
+								<Border Margin="-4" CornerRadius="3" Background="#33000000" IsHitTestVisible="False" Opacity="{DynamicResource GridContainerOpacity}"/>
+								<Border BorderBrush="{DynamicResource GridItemBorderBrush}" Width="Auto" Opacity="{DynamicResource GridContainerOpacity}" Background="#00252525">
+									<Image x:Name="PART_ImageCover"
+								   RenderOptions.BitmapScalingMode="Linear"
 								   Height="350" HorizontalAlignment="Center" />
-							</Border>
+								</Border>
+							</Grid>
 						</StackPanel>
 
                         <!--<TextBlock Name="PART_TextStatus" TextWrapping="Wrap"

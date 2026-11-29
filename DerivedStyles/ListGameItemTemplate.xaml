@@ -10,7 +10,7 @@
                 <ControlTemplate TargetType="{x:Type GameListItem}">
                     <Grid>
                         <Image x:Name="PART_ImageCover"
-                               RenderOptions.BitmapScalingMode="Fant" StretchDirection="Both"
+                               RenderOptions.BitmapScalingMode="Linear" StretchDirection="Both"
                                VerticalAlignment="Center" HorizontalAlignment="Center"
                                Stretch="{Settings CoverArtStretch}" />
                         <Border Background="#AA000000" x:Name="BorderDarken" Visibility="Collapsed" />

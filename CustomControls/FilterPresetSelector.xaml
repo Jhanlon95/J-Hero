@@ -117,7 +117,6 @@
 
     <Style TargetType="{x:Type FilterPresetSelector}">
         <Setter Property="Focusable" Value="False" />
-        <Setter Property="Width" Value="{StaticResource DesignWidth}" />
         <Setter Property="Template">
             <Setter.Value>
                 <ControlTemplate TargetType="{x:Type FilterPresetSelector}">

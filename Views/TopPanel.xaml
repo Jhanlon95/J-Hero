@@ -188,7 +188,7 @@
                                     DockPanel.Dock="Left" Margin="5,0,0,0" Cursor="Hand"
                                     WindowChrome.IsHitTestVisibleInChrome="True">
                                 <Image Source="{ThemeFile 'Images/applogo.png'}"
-                                       Height="40" RenderOptions.BitmapScalingMode="Fant"
+                                       Height="40" RenderOptions.BitmapScalingMode="Linear"
                                        Margin="10,0,5,0"/>
                             </Border>
 

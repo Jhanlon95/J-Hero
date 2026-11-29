@@ -979,7 +979,7 @@
         </Setter>
     </Style>
 
-    <Style x:Key="AchievementsButton" TargetType="ToggleButton">
+    <Style x:Key="PlayniteAchievements_AchievementsButton" TargetType="ToggleButton">
         <Setter Property="FocusVisualStyle" Value="{x:Null}" />
         <Setter Property="Foreground" Value="{DynamicResource TextBrush}" />        
 		<Setter Property="Height" Value="60" />

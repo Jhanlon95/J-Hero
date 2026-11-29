@@ -47,15 +47,12 @@
                                             <Image Name="PART_ImageIcon" MaxHeight="48" MaxWidth="48"
                                                     DockPanel.Dock="Left" Margin="0,0,10,0"
                                                     VerticalAlignment="Center"
-                                                    RenderOptions.BitmapScalingMode="Fant" />
+                                                    RenderOptions.BitmapScalingMode="Linear" />
                                             <TextBlock Name="PART_TextDisplayName" FontFamily="{DynamicResource FontFamily}"
                                                         DockPanel.Dock="Left"
                                                         FontSize="{DynamicResource FontSizeLargest}" Margin="0,0,10,0" TextWrapping="Wrap"
                                                         VerticalAlignment="Center"
                                                         Foreground="{DynamicResource TextBrush}">
-                                                <TextBlock.Effect>
-                                                    <DropShadowEffect ShadowDepth="3" RenderingBias="Quality"/>
-                                                </TextBlock.Effect>
                                             </TextBlock>
                                         </DockPanel>
                                         <StackPanel HorizontalAlignment="Left" VerticalAlignment="Top"
